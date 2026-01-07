@@ -1,5 +1,8 @@
-**질소가계부 FE WIKI**
-> 💸 내 소비의 거품을 빼다
+## 질소가계부 FE WIKI (구 페이지)
 
-**팀원 🌱**
-<table> <tr> <td align="center"> <a href="https://github.com/hyun907"> <img src="https://avatars.githubusercontent.com/hyun907" width="100px;" alt="hyun907"/> <br /> <sub><b>백승현 / 현이</b></sub> </a> </td> <td align="center"> <a href="https://github.com/ssilver01"> <img src="https://avatars.githubusercontent.com/ssilver01" width="100px;" alt="ssilver01"/> <br /> <sub><b>정소은 / 도니</b></sub> </a> </td> </tr> </table>
+이 문서는 기존에 한 파일로 정리되어 있던 통합 위키입니다.  
+현재는 **페이지 단위 위키**로 분리되어 관리됩니다.
+
+- 메인 인덱스: **[`Home`](Home.md)**
+
+> 필요하면 이 파일은 삭제해도 됩니다. (링크 유지만 원하면 남겨두세요.)
