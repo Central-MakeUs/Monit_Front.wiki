@@ -2,10 +2,13 @@
 
 # 💸 질소가계부
 
+<a href="https://github.com/user-attachments/assets/7cd2b223-d9fa-4515-984e-b58a13b3375b">
+  <img src="https://github.com/user-attachments/assets/7cd2b223-d9fa-4515-984e-b58a13b3375b" width="100%" />
+</a>
+
+
+
 ### 내 소비의 거품을 빼다
-<img width="1029" height="581" alt="Frame 2147225605" src="https://github.com/user-attachments/assets/56df842b-8d09-4d25-9ffc-64415af8e336" />
-
-
 <br />
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=next.js&logoColor=white)
