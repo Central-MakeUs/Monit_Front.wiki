@@ -28,25 +28,22 @@
   <tr>
     <td align="center" width="33%">
       <a href="01-프로젝트-개요">
-        <h3>🧩</h3>
-        <b>프로젝트 개요</b>
-        <br />
+        <b>🧩 프로젝트 개요</b>
+        <br /><br />
         <sub>목표 · 핵심 가치 · MVP</sub>
       </a>
     </td>
     <td align="center" width="33%">
       <a href="02-프로젝트-규칙">
-        <h3>🧭</h3>
-        <b>프로젝트 규칙</b>
-        <br />
+        <b>🧭 프로젝트 규칙</b>
+        <br /><br />
         <sub>폴더 구조 · 코딩 규칙 · 브랜치</sub>
       </a>
     </td>
     <td align="center" width="33%">
       <a href="03-팀-소개">
-        <h3>👥</h3>
-        <b>팀 소개</b>
-        <br />
+        <b>👥 팀 소개</b>
+        <br /><br />
         <sub>팀원 · 협업 방식 · 도구</sub>
       </a>
     </td>
@@ -54,25 +51,22 @@
   <tr>
     <td align="center">
       <a href="04-기술-스택">
-        <h3>⚙️</h3>
-        <b>기술 스택</b>
-        <br />
+        <b>⚙️ 기술 스택</b>
+        <br /><br />
         <sub>선택 근거 · 버전 · 비교</sub>
       </a>
     </td>
     <td align="center">
       <a href="05-시스템-구조">
-        <h3>🧱</h3>
-        <b>시스템 구조</b>
-        <br />
+        <b>🧱 시스템 구조</b>
+        <br /><br />
         <sub>FSD · 브릿지 · 데이터 흐름</sub>
       </a>
     </td>
     <td align="center">
       <a href="06-배포-운영">
-        <h3>🚀</h3>
-        <b>배포 / 운영</b>
-        <br />
+        <b>🚀 배포 / 운영</b>
+        <br /><br />
         <sub>CI/CD · 환경 · 자동화</sub>
       </a>
     </td>
@@ -80,25 +74,22 @@
   <tr>
     <td align="center">
       <a href="07-트러블슈팅-ADR">
-        <h3>🧯</h3>
-        <b>트러블슈팅 & ADR</b>
-        <br />
+        <b>🧯 트러블슈팅 & ADR</b>
+        <br /><br />
         <sub>이슈 기록 · 의사결정</sub>
       </a>
     </td>
     <td align="center">
       <a href="08-회고">
-        <h3>📝</h3>
-        <b>기술 선택 회고</b>
-        <br />
+        <b>📝 기술 선택 회고</b>
+        <br /><br />
         <sub>잘한 점 · 아쉬운 점 · 개선</sub>
       </a>
     </td>
     <td align="center">
       <a href="09-레퍼런스">
-        <h3>🔗</h3>
-        <b>레퍼런스</b>
-        <br />
+        <b>🔗 레퍼런스</b>
+        <br /><br />
         <sub>공식 문서 · 참고 자료</sub>
       </a>
     </td>
