@@ -3,6 +3,8 @@
 # 💸 질소가계부
 
 ### 내 소비의 거품을 빼다
+<img width="1029" height="581" alt="Frame 2147225605" src="https://github.com/user-attachments/assets/56df842b-8d09-4d25-9ffc-64415af8e336" />
+
 
 <br />
 
