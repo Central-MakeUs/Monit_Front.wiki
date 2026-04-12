@@ -2,25 +2,37 @@
 
 > 💸 내 소비의 거품을 빼다
 
-지출을 기록할 때 ‘금액’뿐 아니라, ‘소비 당시의 상황’을 함께 남기고, 시간이 지난 후 그 소비의 효용을 다시 입력받아 소비의 맥락과 만족도를 분석 리포트로 보여주는 가계부 서비스
+지출을 기록할 때 '금액'뿐 아니라, '소비 당시의 상황'을 함께 남기고, 시간이 지난 후 그 소비의 효용을 다시 입력받아 **소비의 맥락과 만족도를 분석 리포트로 보여주는 가계부 서비스**
 
 ## Wiki Map
 
-- **🧩 프로젝트 개요**
-  - [`01-프로젝트-개요`](https://github.com/Central-MakeUs/Nitrogen_Front/wiki/01-프로젝트-개요)
-- **🧭 프로젝트 규칙**
-  - [`02-프로젝트-규칙`](https://github.com/Central-MakeUs/Nitrogen_Front/wiki/02-프로젝트-규칙)
-- **👥 팀 소개**
-  - [`03-팀-소개`](https://github.com/Central-MakeUs/Nitrogen_Front/wiki/03-팀-소개)
-- **⚙️ 기술 스택**
-  - [`04-기술-스택`](https://github.com/Central-MakeUs/Nitrogen_Front/wiki/04-기술-스택)
-- **🧱 시스템 구조**
-  - [`05-시스템-구조`](https://github.com/Central-MakeUs/Nitrogen_Front/wiki/05-시스템-구조)
-- **🚀 배포/운영(프론트)**
-  - [`06-배포-운영`](https://github.com/Central-MakeUs/Nitrogen_Front/wiki/06-배포-운영)
-- **🧯 트러블슈팅 & ADR**
-  - [`07-트러블슈팅-ADR`](https://github.com/Central-MakeUs/Nitrogen_Front/wiki/07-트러블슈팅-ADR)
-- **🧠 기술 선택 회고**
-  - [`08-회고`](https://github.com/Central-MakeUs/Nitrogen_Front/wiki/08-회고)
-- **🔗 레퍼런스**
-  - [`09-레퍼런스`](https://github.com/Central-MakeUs/Nitrogen_Front/wiki/09-레퍼런스)
+| 페이지 | 설명 |
+|--------|------|
+| [🧩 01-프로젝트-개요](01-프로젝트-개요) | 프로젝트 목표, 핵심 가치, MVP 범위 |
+| [🧭 02-프로젝트-규칙](02-프로젝트-규칙) | 폴더 구조, 코딩 규칙, 브랜치/커밋 전략 |
+| [👥 03-팀-소개](03-팀-소개) | 팀원 소개, 협업 방식 및 도구 |
+| [⚙️ 04-기술-스택](04-기술-스택) | 기술 선택과 근거 |
+| [🧱 05-시스템-구조](05-시스템-구조) | FSD 아키텍처, 데이터 흐름, 브릿지 패턴 |
+| [🚀 06-배포-운영](06-배포-운영) | CI/CD 파이프라인, 배포 환경, 자동화 |
+| [🧯 07-트러블슈팅-ADR](07-트러블슈팅-ADR) | 트러블슈팅 기록과 ADR |
+| [📝 08-회고](08-회고) | 기술 선택 회고와 향후 개선 방향 |
+| [🔗 09-레퍼런스](09-레퍼런스) | 공식 문서 및 참고 자료 |
+
+## Quick Start
+
+```bash
+# 의존성 설치
+pnpm install
+
+# 전체 개발 서버 실행
+pnpm dev
+
+# 웹만 실행
+pnpm dev:web
+
+# 모바일만 실행
+pnpm dev:mobile
+
+# Storybook 실행
+pnpm storybook
+```
