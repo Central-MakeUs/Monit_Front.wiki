@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💸 질소가계부
+# 💸 모닛
 
 <a href="https://github.com/user-attachments/assets/7cd2b223-d9fa-4515-984e-b58a13b3375b">
   <img src="https://github.com/user-attachments/assets/7cd2b223-d9fa-4515-984e-b58a13b3375b" width="100%" />
